@@ -1,0 +1,47 @@
+
+ORIGIN v1.0
+Understand the Architecture of Life.
+
+ANATOMICAL MODEL CREDITS
+
+Z-Anatomy — The libre 3D atlas of anatomy
+Gauthier Kervyn and contributors
+https://www.z-anatomy.com/
+https://github.com/Z-Anatomy/Models-of-human-anatomy
+
+BodyParts3D — The Database Center for Life Science
+Original model: Kousaku Okubo
+CC BY-SA 2.1 Japan
+https://creativecommons.org/licenses/by-sa/2.1/jp/
+
+ADDITIONAL UPSTREAM MODEL CREDITS
+
+University of Washington — Brainder and White matter
+
+University of Dundee, CAHID — Cranial Nerves and Foramina
+CC BY 4.0
+
+University of Dundee School of Medicine — Anatomy of the Inner Ear
+CC BY-NC-SA 4.0
+
+Lissie Cowley — Kidney
+CC BY-NC 4.0
+
+MODIFICATIONS
+
+Anatomical system separation, mesh conversion,
+GLB export and interactive web visualization.
+
+LICENSING
+
+Applicable adapted Z-Anatomy models are shared
+under Creative Commons Attribution-ShareAlike 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Third-party assets retain their applicable licences.
+
+ORIGIN is an independently developed educational
+web experience and is not affiliated with Z-Anatomy.
+
+For educational use only.
+Not intended for clinical diagnosis.
